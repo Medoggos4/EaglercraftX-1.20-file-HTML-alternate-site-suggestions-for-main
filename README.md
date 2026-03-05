@@ -10,3 +10,10 @@ WOW!!!!
 If u dont trust it and think its a radman troll, CHECK THE CODE (Click "Veiw Raw")
 
 Get resource packs at https://github.com/KingWither4046/eagler-resource-packs/tree/main
+
+could you
+like
+finish this
+there's no bubble columns and the shield is visually broken
+
+also, the shield isn't very usefull without the offhand finished
